@@ -121,7 +121,12 @@ const steps = [
               <a href="https://wa.me/6283134212897?text=Halo%20Binary%20Tech%20Nusantara%2C%20saya%20ingin%20konsultasi%20pembuatan%20aplikasi."
                 target="_blank" rel="noopener noreferrer"
                 class="flex items-center gap-2 hover:text-brand-600">
-                💬 <span>WhatsApp: +62 831-3421-2897</span>
+                💬 <span>WhatsApp Galih: +62 831-3421-2897</span>
+              </a>
+              <a href="https://wa.me/6285111225297?text=Halo%20Binary%20Tech%20Nusantara%2C%20saya%20ingin%20konsultasi%20pembuatan%20aplikasi."
+                target="_blank" rel="noopener noreferrer"
+                class="flex items-center gap-2 hover:text-brand-600">
+                💬 <span>WhatsApp Filza: +62 851-1122-5297</span>
               </a>
             </li>
           </ul>
