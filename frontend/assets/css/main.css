@@ -1,0 +1,9 @@
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-slate-700 antialiased; }
+.container-x { @apply mx-auto w-full max-w-6xl px-5; }
+.section { @apply py-20 md:py-28; }
+.eyebrow { @apply text-sm font-semibold uppercase tracking-widest text-brand-600; }
+.h2 { @apply mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl; }
+.btn { @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition; }
+.btn-primary { @apply bg-slate-900 text-white hover:bg-brand-600; }
+.btn-ghost { @apply border border-slate-200 text-slate-800 hover:border-slate-900; }
