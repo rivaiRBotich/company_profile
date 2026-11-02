@@ -44,15 +44,7 @@ export const fallbackProjects: Project[] = [
     description: 'Integrasi perangkat ESP32 dan PLC ke dashboard web. Data sensor dikirim ke cloud, divisualisasikan, dan memicu alarm saat melewati batas.',
     features: ['Data sensor real-time', 'Grafik & histori', 'Alarm & notifikasi', 'Integrasi ESP32 / PLC'],
     tech: ['ESP32', 'Laravel', 'MQTT / REST'], color: '#ef4444',
-    image: '/projects/Iot.png',
-  },
-  {
-    slug: 'analitik-ai', title: 'Dashboard Analitik & AI', category: 'Data & AI',
-    tagline: 'Ubah data bisnis menjadi insight dan prediksi yang bisa ditindaklanjuti.',
-    description: 'Dashboard yang menggabungkan data operasional dengan model machine learning untuk klasifikasi, prediksi, dan rekomendasi.',
-    features: ['Visualisasi interaktif', 'Klasifikasi & prediksi ML', 'Integrasi data multi-sumber', 'Laporan otomatis'],
-    tech: ['Python', 'Laravel', 'TensorFlow'], color: '#6366f1',
-    image: '/projects/analisa.png',
+    image: '/projects/IoT.jpg',
   },
   {
     slug: 'monitoring-truk', title: 'Dashboard Monitoring Truk', category: 'Logistik & Fleet',
@@ -60,6 +52,6 @@ export const fallbackProjects: Project[] = [
     description: 'Dashboard monitoring armada yang menampilkan posisi truk lewat GPS, riwayat perjalanan, dan status kendaraan secara langsung. Admin bisa memantau pengiriman, mendeteksi keterlambatan atau penyimpangan rute, dan mendapat laporan operasional otomatis untuk menekan biaya dan meningkatkan efisiensi.',
     features: ['Pelacakan posisi live di peta', 'Riwayat rute & perjalanan', 'Notifikasi keluar rute & overspeed', 'Status kendaraan & pengemudi', 'Laporan jarak, waktu & BBM otomatis'],
     tech: ['Laravel', 'Nuxt', 'GPS / IoT', 'Python'], color: '#6366f1',
-    image: '/projects/gps.png',
+    image: '/projects/gps.jpg',
   },
 ]

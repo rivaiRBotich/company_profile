@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-01T11:48:38.558Z",
+  "date": "2026-11-02T03:10:40.008Z",
   "preset": "nitro-dev",
   "framework": {
     "name": "nuxt",
@@ -9,9 +9,9 @@
     "nitro": "2.13.5"
   },
   "dev": {
-    "pid": 17520,
+    "pid": 28388,
     "workerAddress": {
-      "socketPath": "\\\\.\\pipe\\nitro-worker-17520-1-1-4368.sock"
+      "socketPath": "\\\\.\\pipe\\nitro-worker-28388-3-3-981.sock"
     }
   }
 }

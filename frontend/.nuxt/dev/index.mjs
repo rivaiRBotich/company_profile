@@ -654,7 +654,7 @@ const _inlineRuntimeConfig = {
     }
   },
   "public": {
-    "apiBase": "http://localhost:8000/api"
+    "apiBase": "/api"
   }
 };
 const envOptions = {
@@ -2087,7 +2087,7 @@ const _jkJEBqgalyv1JVgM5AUoLuJAYGY2MZMxlxcZ8rUtJAk = (function(nitro) {
 
 const rootDir = "C:/Users/adria/Documents/data vai/web/binary-tech-nusantara/binary-tech-nusantara/frontend";
 
-const appHead = {"meta":[{"name":"viewport","content":"width=device-width, initial-scale=1"},{"charset":"utf-8"},{"name":"description","content":"Binary Tech Nusantara, sejak 2019 membangun aplikasi web, mobile, IoT, dan AI untuk bisnis di Indonesia."}],"link":[{"rel":"icon","type":"image/x-icon","href":"/favicon.ico"},{"rel":"preconnect","href":"https://fonts.googleapis.com"},{"rel":"preconnect","href":"https://fonts.gstatic.com","crossorigin":""},{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"}],"style":[],"script":[],"noscript":[],"htmlAttrs":{"lang":"id"},"title":"Binary Tech Nusantara — Jasa Pembuatan Aplikasi"};
+const appHead = {"meta":[{"name":"viewport","content":"width=device-width, initial-scale=1"},{"charset":"utf-8"},{"name":"description","content":"Binary Tech Nusantara, sejak 2019 membangun aplikasi web, mobile, IoT, dan AI untuk bisnis di Indonesia."}],"link":[{"rel":"icon","type":"image/png","href":"/logo.png"},{"rel":"preconnect","href":"https://fonts.googleapis.com"},{"rel":"preconnect","href":"https://fonts.gstatic.com","crossorigin":""},{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"}],"style":[],"script":[],"noscript":[],"htmlAttrs":{"lang":"id"},"title":"Binary Tech Nusantara"};
 
 const appRootTag = "div";
 

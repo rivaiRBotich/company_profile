@@ -19,7 +19,7 @@ async function submit() {
 const input = 'w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100'
 </script>
 
-<template>
+<!-- <template>
   <div class="space-y-4">
     <div class="grid gap-4 md:grid-cols-2">
       <input v-model="form.name" :class="input" placeholder="Nama lengkap" required />
@@ -33,4 +33,4 @@ const input = 'w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outli
     <p v-if="status === 'ok'" class="text-sm text-emerald-600">Terima kasih! Pesan Anda sudah kami terima, kami segera menghubungi Anda.</p>
     <p v-if="status === 'error'" class="text-sm text-red-600">{{ errorMsg }}</p>
   </div>
-</template>
+</template> -->

@@ -8,12 +8,12 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'id' },
-      title: 'Binary Tech Nusantara — Jasa Pembuatan Aplikasi',
+      title: 'Binary Tech Nusantara',
       meta: [
         { name: 'description', content: 'Binary Tech Nusantara, sejak 2019 membangun aplikasi web, mobile, IoT, dan AI untuk bisnis di Indonesia.' },
       ],
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'icon', type: 'image/png', href: '/logo.png' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
