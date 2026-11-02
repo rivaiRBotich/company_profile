@@ -58,7 +58,7 @@ const steps = [
     <section id="layanan" class="section bg-slate-50">
       <div class="container-x">
         <p class="eyebrow">Layanan</p>
-        <h2 class="h2 max-w-xl">Dari ide sampai aplikasi yang berjalan.</h2>
+        <h2 class="h2 max-w-xl">Dari ide sampai aplikasi yang dibangun</h2>
         <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           <div v-for="s in services" :key="s.title" class="rounded-2xl border border-slate-200 bg-white p-6">
             <div class="text-3xl">{{ s.icon }}</div>
@@ -73,7 +73,7 @@ const steps = [
     <section id="project" class="section">
       <div class="container-x">
         <p class="eyebrow">Contoh Project</p>
-        <h2 class="h2 max-w-xl">Solusi nyata untuk berbagai industri.</h2>
+        <h2 class="h2 max-w-xl">Solusi untuk industri</h2>
         <p class="mt-4 max-w-xl text-slate-600">Beberapa contoh aplikasi yang kami bangun. Setiap sistem bisa disesuaikan dengan kebutuhan Anda.</p>
         <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <ProjectCard v-for="p in projects" :key="p.slug" :project="p" />
@@ -84,8 +84,8 @@ const steps = [
     <!-- PROSES -->
     <section id="proses" class="section bg-slate-900 text-white">
       <div class="container-x">
-        <p class="eyebrow !text-brand-100">Cara Kerja</p>
-        <h2 class="mt-3 text-3xl font-bold tracking-tight md:text-4xl">Proses yang jelas, tanpa kejutan.</h2>
+        <!-- <p class="eyebrow !text-brand-100">Cara Kerja</p> -->
+        <h2 class="mt-3 text-3xl font-bold tracking-tight md:text-4xl">Alur Pengerjaan</h2>
         <div class="mt-12 grid gap-8 md:grid-cols-4">
           <div v-for="s in steps" :key="s.n">
             <p class="font-mono text-sm text-brand-100">{{ s.n }}</p>
@@ -101,8 +101,8 @@ const steps = [
       <div class="container-x grid gap-12 md:grid-cols-2">
         <div>
           <p class="eyebrow">Kontak</p>
-          <h2 class="h2">Punya ide aplikasi? Mari Diskusikan.</h2>
-          <p class="mt-4 text-slate-600">Ceritakan kebutuhan Anda. Konsultasi awal gratis dan tanpa kewajiban.</p>
+          <h2 class="h2">Punya ide untuk merancang aplikasi? Mari Diskusikan.</h2>
+          <p class="mt-4 text-slate-600">Ceritakan kebutuhan Anda, Konsultasi awal gratis dan tanpa biaya.</p>
           <ul class="mt-8 space-y-3 text-sm text-slate-600">
             <li>
               <a href="https://maps.app.goo.gl/8h31pBSkdXN8oXE1A"
