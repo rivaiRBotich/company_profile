@@ -5,7 +5,14 @@ const project = computed(() => projects.value.find((p) => p.slug === route.param
 
 if (!project.value) throw createError({ statusCode: 404, statusMessage: 'Project tidak ditemukan', fatal: true })
 
-useHead({ title: `${project.value!.title} — Binary Tech Nusantara` })
+const p = project.value!
+useSeoMeta({
+  title: `${p.title} | Binary Tech Nusantara`,
+  description: p.description.slice(0, 155),
+  ogTitle: p.title,
+  ogDescription: p.tagline,
+  ogImage: p.image,
+})
 const others = computed(() => projects.value.filter((p) => p.slug !== route.params.slug).slice(0, 3))
 </script>
 
@@ -21,7 +28,7 @@ const others = computed(() => projects.value.filter((p) => p.slug !== route.para
         <!-- KIRI: gambar + deskripsi -->
         <div class="md:col-span-2">
           <!-- gambar asli jika ada -->
-          <img v-if="project.image" :src="project.image" :alt="project.title"
+          <img v-if="project.image" :src="project.image" :alt="project.imageAlt || project.title"
                class="w-full rounded-2xl border border-slate-200 shadow-sm" />
 
           <!-- mockup cadangan jika project belum punya gambar -->

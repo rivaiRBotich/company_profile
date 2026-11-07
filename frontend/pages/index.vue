@@ -1,4 +1,11 @@
 <script setup lang="ts">
+useSeoMeta({
+  title: 'Jasa Pembuatan Aplikasi Medan | Binary Tech Nusantara',
+  description: 'Software house di Medan sejak 2019. Jasa pembuatan aplikasi web, mobile, IoT, dan AI: sistem klinik, absensi, stok gudang, kasir, dan monitoring industri.',
+  ogTitle: 'Binary Tech Nusantara — Jasa Pembuatan Aplikasi',
+  ogImage: '/logo.png',
+})
+
 const projects = await useProjects()
 const years = new Date().getFullYear() - 2019
 
