@@ -3,6 +3,7 @@ export interface Project {
   slug: string; title: string; category: string; tagline: string; description: string
   features: string[]; tech: string[]; color: string
   image?:string
+  location?: string
 }
 
 export const fallbackProjects: Project[] = [
@@ -53,5 +54,14 @@ export const fallbackProjects: Project[] = [
     features: ['Pelacakan posisi live di peta', 'Riwayat rute & perjalanan', 'Notifikasi keluar rute & overspeed', 'Status kendaraan & pengemudi', 'Laporan jarak, waktu & BBM otomatis'],
     tech: ['Laravel', 'Nuxt', 'GPS / IoT', 'Python'], color: '#6366f1',
     image: '/projects/gps.jpg',
+  },
+    {
+    slug: 'safety-detection', title: 'Dashboard Monitoring dan Controlling Safety dengan Portal Gate', category: 'Keselamatan & Industri',
+    tagline: 'Sistem automation portal gate untuk deteksi safety.',
+    description: 'Sistem ini menampilkan kondisi keselamatan di area kerja secara langsung, mulai dari status deteksi karyawan yang tidak memakai safty lengkap seperti vest,helm,dan sepatu. Sistem ini dirancang untuk keselamatan apabila karyawan tidak mengenakan atribut safety yang lengkap maka portal gate tidak akan terbuka dan alarm akan menyala sebaliknya jika karyawan memakai atribut lengkap maka portal gate akan terbuka.',
+    features: ['Deteksi safety', 'Kontrol buka dan tutup portal gate Secara otomatis'],
+    tech: ['Laravel', 'Nuxt', 'IoT', 'Python'], color: '#6366f1',
+    image: '/projects/safety-detection.jpg',
+    location: 'Pertamina-gas',
   },
 ]

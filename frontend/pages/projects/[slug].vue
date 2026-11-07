@@ -48,6 +48,12 @@ const others = computed(() => projects.value.filter((p) => p.slug !== route.para
 
         <!-- KANAN: fitur, teknologi, tombol -->
         <aside class="space-y-8">
+          <div v-if="project.location">
+            <h3 class="font-bold text-slate-900">Lokasi project</h3>
+            <p class="mt-3 flex items-center gap-2 text-sm text-slate-600">
+              <span>📍</span>{{ project.location }}
+            </p>
+          </div>
           <div>
             <h3 class="font-bold text-slate-900">Fitur utama</h3>
             <ul class="mt-3 space-y-2 text-sm text-slate-600">
