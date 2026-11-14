@@ -65,4 +65,17 @@ export const fallbackProjects: Project[] = [
     image: '/projects/deteksi-apd-portal-gate.jpg', imageAlt: 'Dashboard sistem deteksi APD dan portal gate otomatis',
     location: 'Industri migas',
   },
+  {
+    slug: 'jasa-3d-printing-desain-3d-custom',
+    title: 'Jasa 3D Printing & Desain 3D Custom',
+    category: '3D Printing & Desain Produk',
+    tagline: 'Layanan cetak 3D printing dan desain produk custom untuk membuat prototipe, komponen mekanik, miniatur, dan berbagai produk sesuai kebutuhan.',
+    description: 'Layanan jasa 3D printing dan desain 3D custom untuk kebutuhan industri, bisnis, pendidikan, maupun personal. Proses dimulai dari pembuatan desain dan pemodelan 3D hingga pencetakan menjadi produk fisik menggunakan teknologi 3D printer. Kami melayani pembuatan prototipe produk, komponen mekanik, spare part custom, miniatur, serta berbagai produk dengan bentuk dan spesifikasi sesuai permintaan.',
+    features: [ 'Jasa cetak 3D printing custom','Desain dan pemodelan objek 3D','Pembuatan prototipe produk','Cetak spare part dan komponen mekanik','Pembuatan miniatur dan produk dekoratif','Penyesuaian ukuran, bentuk, dan desain produk'],
+    tech: ['3D Printing', '3D Modeling', 'CAD', 'FDM', 'STL'],
+    color: '#6366f1',
+    image: '/projects/3D-Printing.jpeg',
+    imageAlt: 'Jasa 3D printing custom dan desain produk 3D untuk prototipe dan komponen mekanik',
+    location: 'Layanan 3D Printing'
+  }
 ]
